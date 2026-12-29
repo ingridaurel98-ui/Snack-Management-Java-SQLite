@@ -44,7 +44,7 @@ public class JSnacker
     
     public static void main(String[] args) {
         
-        // Kleine Gemeinheit zum Verstaendnis. So lauefts auf jeden Fall nicht...
+        
         JSnacker js = new JSnacker("snack.db");
         
         boolean stop = false;
@@ -75,7 +75,7 @@ public class JSnacker
     public void printAllSnacks() {
         try {
 
-// Hier Ihr Code...
+
             // wird benutzt um eine sql_ Anweisung vorzubereiten und auszuführen
             PreparedStatement pst = conn.prepareStatement(sql_get_snacks);
             // sql abfrage an die datenbank zu senden
@@ -100,7 +100,7 @@ public class JSnacker
     public int insertNewSnack() {
         try {
 
-// Hier Ihr Code...
+
             Scanner sc = new Scanner(System.in);
             System.out.println("Name des Snacks:");
             String name = sc.nextLine();
